@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.alicediogoal.ser",
+    "sha256_cert_fingerprints": ["AD:C1:FA:53:62:25:BD:EA:B2:94:E0:EB:FE:EA:C8:E5:14:D0:01:45:2C:57:23:6E:BA:8B:56:39:36:E0:15:63"]
+  }
+}]
